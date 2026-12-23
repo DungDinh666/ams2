@@ -1,0 +1,13 @@
+{
+  "projectId": "73693260",
+  "functions": {
+    "auth-diag": {
+      "hasChanged": false,
+      "hash": "1e57ac6b35155ffc46fe165fb09b284beed778bb9ef0ce1272e9d66af70dc90d"
+    },
+    "manage-users": {
+      "hasChanged": false,
+      "hash": "fb0c1db249b7da3196a427e1063fcc1ce08a42437528b538ced03cde8f5e4e5b"
+    }
+  }
+}
